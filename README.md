@@ -138,13 +138,20 @@ Working on athlete intelligence and sports analytics platforms, contributing to 
 **Status:** Currently Working
 ---
 
-## 🏆 Leadership
-
-**President – INVICTUS Association (AI & DS), 2026–2027**
-
-Former Vice President, contributing to technical events, student engagement and knowledge-sharing initiatives.
-
 ---
+
+## 🏆 Leadership & Responsibilities
+
+### President – INVICTUS Association (AI & DS)
+**2026–2027**
+
+- Leading student activities and technical initiatives within the AI & Data Science department.
+- Coordinating technical events, workshops and knowledge-sharing sessions.
+- Encouraging collaboration, innovation and peer learning.
+- Previously served as Vice President.
+
+### Key Achievement
+- INVICTUS Association – Best Event Award at Technofete'26.
 
 ## 🤝 Let's Connect
 
