@@ -88,10 +88,17 @@ A smart agriculture solution that analyses soil conditions using sensor data and
 - Product recommendations based on external factors.
 - Data-driven support for agricultural decision-making.
 
-### 4. Trade Market Analytics
-A market analytics project exploring Large Language Models, Retrieval-Augmented Generation and BiLSTM for contextual information retrieval and sequential market-data analysis.
+### 📈 Trade Market Analytics – AI-Powered Market Intelligence
 
-**Tech:** Python, LLM, RAG, BiLSTM, Deep Learning, NLP.
+An intelligent market analytics solution integrating Large Language Models, Retrieval-Augmented Generation (RAG) and BiLSTM networks to explore contextual information and sequential market data.
+
+**Tech Stack:** Python | LLM | RAG | BiLSTM | Deep Learning
+
+**Key Technologies:**
+- Large Language Models for contextual intelligence.
+- RAG for information retrieval and context enrichment.
+- BiLSTM for sequential data analysis.
+- Integration of AI techniques for market analytics.
 
 ---
 
