@@ -69,6 +69,29 @@ A market analytics project exploring Large Language Models, Retrieval-Augmented 
 
 ---
 
+---
+---
+
+## 🚀 Engineering Focus
+
+| Domain | What I Work On |
+|---|---|
+| 🤖 AI & Machine Learning | Predictive modelling, Deep Learning, NLP |
+| 👁️ Computer Vision | YOLO, OpenCV, Object Tracking |
+| 📊 Data Analytics | Python, SQL, Power BI, Data Visualisation |
+| 🧠 Intelligent Systems | LLMs, RAG, BiLSTM |
+| 🌐 Development | Flask, React.js, REST APIs |
+
+## 🎯 Current Focus
+
+- Building real-time computer vision applications.
+- Exploring AI-powered analytics and intelligent systems.
+- Developing practical machine learning solutions.
+- Improving software engineering and open-source collaboration.
+
+---
+---
+
 ## 💼 Professional Experience
 
 **Product & Data Analyst Intern – ScoutEdge**
