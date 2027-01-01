@@ -124,13 +124,18 @@ An intelligent market analytics solution integrating Large Language Models, Retr
 
 ---
 ---
+### 💼 Product & Data Analyst Intern – ScoutEdge
 
-## 💼 Professional Experience
+Working on athlete intelligence and sports analytics platforms, contributing to product analysis, data structuring and athlete profile development.
 
-**Product & Data Analyst Intern – ScoutEdge**
+**Focus Areas:**
+- ScoutEdge Athlete Profile and Live Resume.
+- Athlete data organisation and profile structuring.
+- Sports analytics and performance insights.
+- Product workflow analysis and feature planning.
+- QR-based athlete profile sharing concepts.
 
-Working on sports analytics, athlete profiling and data-driven product development.
-
+**Status:** Currently Working
 ---
 
 ## 🏆 Leadership
