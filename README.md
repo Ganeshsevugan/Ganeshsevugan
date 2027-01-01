@@ -47,10 +47,19 @@ I enjoy transforming complex data into intelligent solutions and building practi
 
 ## 🚀 Featured Projects
 
-### 1. CricketAI – AI-Powered Cricket Analytics
-Machine learning-based cricket analytics platform for player performance prediction, impact scoring, talent identification, pressure analysis and Best Playing XI recommendations.
+### 🏏 CricketAI – AI-Powered Cricket Analytics Platform
 
-**Tech:** Python, Flask, Scikit-learn, Pandas, NumPy, Chart.js.
+An intelligent cricket analytics platform designed to predict player performance, evaluate match impact, identify emerging talent and recommend an optimized Best Playing XI.
+
+**Tech Stack:** Python | Flask | Scikit-learn | Pandas | NumPy | Chart.js
+
+**Key Features:**
+- Player performance prediction using Machine Learning.
+- Player impact scoring and pressure analysis.
+- Young talent identification using clustering.
+- Best Playing XI recommendations using optimization.
+
+🔗 [View Project Repository](https://github.com/Ganeshsevugan/Intelli-Scout)
 
 ### 2. Real-Time Adaptive Abnormal Human Behaviour Detection System
 Developing a computer vision system that analyses human movement and identifies unusual behavioural patterns from video streams.
