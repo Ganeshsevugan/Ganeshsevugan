@@ -76,10 +76,17 @@ An AI-powered surveillance solution that analyses human movement patterns and id
 
 **Status:** 🚧 In Development
 
-### 3. AgriGen Tech – Smart Agriculture Analytics
-An intelligent agriculture solution combining soil sensor data and satellite imagery to analyse agricultural conditions and recommend suitable products based on external factors.
+### 🌱 AgriGen Tech – Intelligent Smart Agriculture
 
-**Tech:** AI, Machine Learning, IoT, Satellite Image Analysis, Data Analytics.
+A smart agriculture solution that analyses soil conditions using sensor data and satellite imagery to help farms identify suitable agricultural products based on multiple external factors.
+
+**Focus Areas:** Smart Agriculture | Soil Analysis | Sensor Data | Satellite Imagery
+
+**Key Features:**
+- Soil condition analysis using sensor data.
+- Agricultural insights using satellite imagery.
+- Product recommendations based on external factors.
+- Data-driven support for agricultural decision-making.
 
 ### 4. Trade Market Analytics
 A market analytics project exploring Large Language Models, Retrieval-Augmented Generation and BiLSTM for contextual information retrieval and sequential market-data analysis.
