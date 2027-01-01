@@ -153,11 +153,21 @@ Working on athlete intelligence and sports analytics platforms, contributing to 
 ### Key Achievement
 - INVICTUS Association – Best Event Award at Technofete'26.
 
-## 🤝 Let's Connect
-
-- 💼 LinkedIn: [Ganesh Sevugan Chetty](https://www.linkedin.com/in/ganeshsevuganchetty/)
-- 💻 GitHub: [@Ganeshsevugan](https://github.com/Ganeshsevugan)
-
 ---
 
-*Building intelligent solutions. Learning continuously. Creating impact through technology.* 🚀
+## 🤝 Let's Connect
+
+I'm open to AI/ML, Data Science, Computer Vision and Data Analytics opportunities, collaborations and professional networking.
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ganeshsevuganchetty/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="https://github.com/Ganeshsevugan">
+    <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+  </a>
+</p>
+
+<p align="center">
+  <b>Open to opportunities in India, UAE and internationally.</b>
+</p>
