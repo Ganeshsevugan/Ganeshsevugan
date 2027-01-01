@@ -61,10 +61,20 @@ An intelligent cricket analytics platform designed to predict player performance
 
 🔗 [View Project Repository](https://github.com/Ganeshsevugan/Intelli-Scout)
 
-### 2. Real-Time Adaptive Abnormal Human Behaviour Detection System
-Developing a computer vision system that analyses human movement and identifies unusual behavioural patterns from video streams.
+### 🎥 Real-Time Adaptive Abnormal Human Behaviour Detection System
 
-**Tech:** Python, YOLOv11, ByteTrack, MediaPipe, OpenCV, Flask, React.js.
+An AI-powered surveillance solution that analyses human movement patterns and identifies potentially abnormal behaviour using computer vision and adaptive motion analysis.
+
+**Tech Stack:** Python | YOLOv11 | ByteTrack | MediaPipe | OpenCV | Flask | React.js
+
+**Key Features:**
+- Real-time human detection and tracking.
+- Movement speed and acceleration analysis.
+- Human posture and pose estimation.
+- Adaptive threshold-based abnormal behaviour detection.
+- CCTV and webcam video analysis.
+
+**Status:** 🚧 In Development
 
 ### 3. AgriGen Tech – Smart Agriculture Analytics
 An intelligent agriculture solution combining soil sensor data and satellite imagery to analyse agricultural conditions and recommend suitable products based on external factors.
